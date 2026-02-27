@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- daisyui + tailwind -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen max-w-md bg-base-200 mx-auto">
+    <header>
+      <div>
+        <h2 class="text-center" >Welcome! to my prediction game</h2>
+        <div>
+            <p class="text-neutral font-bold">Available Balance: <span class="border-1" id="balance">5000</span></p>
+        </div>
+        
+      </div>
+    </header>
+    <section class="grid grid-cols-2 gap-5 mt-5">
+      <div class="border-2">
+        <label for="">Please Predict your Digit:</label><br />
+        <input class="w-full" id="inputDigit" type="text" readonly /><br />
+        <div class="grid grid-cols-3">
+        <button onclick="selectDigit(1)" class="btn">1</button>
+        <button onclick="selectDigit(2)" class="btn">2</button>
+        <button onclick="selectDigit(3)" class="btn">3</button>
+        <button onclick="selectDigit(4)" class="btn">4</button>
+        <button onclick="selectDigit(5)" class="btn">5</button>
+        <button onclick="selectDigit(6)" class="btn">6</button>
+        </div>
+      </div>
+      <div class="border-2">
+        <label for="">Please Select your amount:</label><br>
+        <input class="w-full" id="inputAmount" type="text" readonly><br>
+        <div class="grid grid-cols-3">
+        <button onclick="selectAmount(50)" class="btn">50</button>
+        <button onclick="selectAmount(100)" class="btn">100</button>
+        <button onclick="selectAmount(200)" class="btn">200</button>
+        <button onclick="selectAmount(300)" class="btn">300</button>
+        <button onclick="selectAmount(400)" class="btn">400</button>
+        <button onclick="selectAmount(500)" class="btn">500</button>
+        </div>
+      </div>
+    </section>
+    <section class="mt-5">
+        <div>
+            <h1>generated number is:</h1>
+            <input id="genNumber" class="w-5/10" type="text">
+        </div>
+    </section>
+    <button id="startProcess" class="btn bg-primary items-center mt-5 text-base-100">Start</button>
+    <h3 id="result"></h3>
+    <script src="index.js"></script>
+  </body>
+</html>
